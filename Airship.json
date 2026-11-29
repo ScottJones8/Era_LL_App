@@ -23,7 +23,7 @@
   "modules": [
     { "id": "bridge", "name": "Bridge", "type": "Core", "effect": "Flying, navigation and mission planning. The Captain works from here. If it's damaged: -2 dice on flying rolls.", "status": "active", "crew": "", "order": "", "bay": "", "hidden": false },
     { "id": "engine-room", "name": "Engine Room", "type": "Core", "effect": "Powers the rotors. The Engine tier sets speed and how hard the ship is to catch. If it's damaged: -1 Engine tier.", "status": "active", "crew": "", "order": "", "bay": "", "hidden": false },
-    { "id": "crew-quarters", "name": "Crew Quarters", "type": "Core", "effect": "Room for up to 4 crew. Each crew member costs 1 Crystal of upkeep per downtime. If it's damaged: crew bonuses are halved.", "status": "active", "crew": "", "order": "", "bay": "", "hidden": false },
+    { "id": "crew-quarters", "name": "Crew Quarters", "type": "Core", "effect": "Room for up to 4 crew. Each crew member costs 100 Aur of upkeep per downtime. If it's damaged: crew bonuses are halved.", "status": "active", "crew": "", "order": "", "bay": "", "hidden": false },
     { "id": "cargo-hold", "name": "Cargo Hold", "type": "Core", "effect": "6 units of cargo. Still fitted with six Stardust pod cradles. If it's damaged: lose 1 unit of cargo.", "status": "active", "crew": "", "order": "", "bay": "", "hidden": false }
   ],
 
@@ -70,7 +70,7 @@
     { "name": "Repair", "on": false, "description": "Intelligence + Engineering, rolled until you stop. Every 2 Successes restores 1 Hull. A damaged module needs 10 Successes.", "hidden": false },
     { "name": "Recharge", "on": false, "description": "+2 Aether charges. A full recharge at a city Crystal generator costs 3 Crystals.", "hidden": false },
     { "name": "Craft / Install", "on": false, "description": "Work on installing a module or crafting an item. Progress carries over between turns.", "hidden": false },
-    { "name": "Generate Resources", "on": false, "description": "A social roll such as Charisma + Persuasion. You earn Crystals equal to your Successes times the cargo units in use (up to 6). Needs cargo to sell.", "hidden": false },
+    { "name": "Generate Resources", "on": false, "description": "A social roll such as Charisma + Persuasion. You earn 100 Aur for each Success, times the cargo units in use (up to 6). Needs cargo to sell.", "hidden": false },
     { "name": "Recruit", "on": false, "description": "At a dock: Charisma + Persuasion. 3 Successes finds a candidate for a role you name.", "hidden": false },
     { "name": "Crew Task", "on": false, "description": "Spend time with one crew member. On 3 Successes their loyalty goes up one step.", "hidden": false },
     { "name": "Lie Low", "on": false, "description": "Stardust Heat -1. You can't also Generate Resources this turn.", "hidden": false },
@@ -85,22 +85,22 @@
 
   "upgradeTree": [
     { "tier": 1, "name": "Base Systems", "unlock": "Available now", "locked": false, "hidden": false, "nodes": [
-      { "name": "Engine Mk I", "path": "", "effect": "Engine goes up one tier (Medium to High): +1 die on flying rolls, shorter long journeys, and the storms around the Polar Region can be flown. Standard install: 50 Crystals or 2 Components.", "status": "available", "hidden": false },
-      { "name": "Basic Cannons", "path": "", "effect": "The ship's first weapon. 6 dice, Damage Threshold 7, Critical 10. A Combat module that takes a bay. Standard install: 50 Crystals or 2 Components.", "status": "available", "hidden": false },
-      { "name": "Light Shield", "path": "", "effect": "Shields go from None to Light: every hit does 1 less damage. Standard install: 50 Crystals or 2 Components.", "status": "available", "hidden": false }
+      { "name": "Engine Mk I", "path": "", "effect": "Engine goes up one tier (Medium to High): +1 die on flying rolls, shorter long journeys, and the storms around the Polar Region can be flown. Standard install: 5,000 Aur or 2 Components.", "status": "available", "hidden": false },
+      { "name": "Basic Cannons", "path": "", "effect": "The ship's first weapon. 6 dice, Damage Threshold 7, Critical 10. A Combat module that takes a bay. Standard install: 5,000 Aur or 2 Components.", "status": "available", "hidden": false },
+      { "name": "Light Shield", "path": "", "effect": "Shields go from None to Light: every hit does 1 less damage. Standard install: 5,000 Aur or 2 Components.", "status": "available", "hidden": false }
     ] },
     { "tier": 2, "name": "Specialisation", "unlock": "After the first boss. Choose one path per boss defeated.", "locked": true, "hidden": false, "nodes": [
-      { "name": "Aether Cannons II", "path": "Combat", "effect": "Upgrades the cannons to 8 dice with Damage Threshold 6. Needs Basic Cannons. Standard install: 50 Crystals or 2 Components.", "status": "locked", "hidden": false },
-      { "name": "Targeting AI", "path": "Combat", "effect": "+2 dice on ship weapon rolls. If no one takes the Gunner station, the AI fires with 5 dice. Standard install: 50 Crystals or 2 Components.", "status": "locked", "hidden": false },
-      { "name": "Workshop Bay", "path": "Utility", "effect": "Crafting and install jobs need 25% fewer Successes, and the party can craft gear aboard. Needed for Refit Identity. Standard module: 50 Crystals or 2 Components.", "status": "locked", "hidden": false },
-      { "name": "Scanner Array", "path": "Utility", "effect": "+2 dice on scanning and navigation. Once per mission, reveal one hidden location nearby. Standard module: 50 Crystals or 2 Components.", "status": "locked", "hidden": false },
+      { "name": "Aether Cannons II", "path": "Combat", "effect": "Upgrades the cannons to 8 dice with Damage Threshold 6. Needs Basic Cannons. Standard install: 5,000 Aur or 2 Components.", "status": "locked", "hidden": false },
+      { "name": "Targeting AI", "path": "Combat", "effect": "+2 dice on ship weapon rolls. If no one takes the Gunner station, the AI fires with 5 dice. Standard install: 5,000 Aur or 2 Components.", "status": "locked", "hidden": false },
+      { "name": "Workshop Bay", "path": "Utility", "effect": "Crafting and install jobs need 25% fewer Successes, and the party can craft gear aboard. Needed for Refit Identity. Standard module: 5,000 Aur or 2 Components.", "status": "locked", "hidden": false },
+      { "name": "Scanner Array", "path": "Utility", "effect": "+2 dice on scanning and navigation. Once per mission, reveal one hidden location nearby. Standard module: 5,000 Aur or 2 Components.", "status": "locked", "hidden": false },
       { "name": "Bond Chamber", "path": "Ethereal", "effect": "+2 dice on Willpower checks tied to the bond. Once per downtime, remove one bond-related Status. Advanced module: 100 Crystals or 4 Components.", "status": "locked", "hidden": false },
       { "name": "Resonance Engine", "path": "Ethereal", "effect": "Once per mission, spend 2 Aether charges: every Ethereal aboard gets back one used spell slot. Advanced module: 100 Crystals or 4 Components.", "status": "locked", "hidden": false }
     ] },
     { "tier": 3, "name": "Hybrid Builds", "unlock": "Needs upgrades from two paths.", "locked": true, "hidden": false, "nodes": [
-      { "name": "Phase Weapons", "path": "Combat + Ethereal", "effect": "Spend 1 Aether charge when the ship fires: that attack ignores the target's shields. Advanced install: 100 Crystals or 4 Components.", "status": "locked", "hidden": false },
-      { "name": "Energy Efficiency Systems", "path": "Utility + Ethereal", "effect": "Aether Core +2 maximum, and a Recharge order restores 3 charges instead of 2. Advanced install: 100 Crystals or 4 Components.", "status": "locked", "hidden": false },
-      { "name": "Auto-Repair Combat Systems", "path": "Combat + Utility", "effect": "At the end of each ship combat round, repair 1 Hull. Once per combat, a damaged module comes back online by itself. Advanced install: 100 Crystals or 4 Components.", "status": "locked", "hidden": false }
+      { "name": "Phase Weapons", "path": "Combat + Ethereal", "effect": "Spend 1 Aether charge when the ship fires: that attack ignores the target's shields. Advanced install: 10,000 Aur or 4 Components.", "status": "locked", "hidden": false },
+      { "name": "Energy Efficiency Systems", "path": "Utility + Ethereal", "effect": "Aether Core +2 maximum, and a Recharge order restores 3 charges instead of 2. Advanced install: 10,000 Aur or 4 Components.", "status": "locked", "hidden": false },
+      { "name": "Auto-Repair Combat Systems", "path": "Combat + Utility", "effect": "At the end of each ship combat round, repair 1 Hull. Once per combat, a damaged module comes back online by itself. Advanced install: 10,000 Aur or 4 Components.", "status": "locked", "hidden": false }
     ] },
     { "tier": 4, "name": "Apex Systems", "unlock": "After three bosses.", "locked": true, "hidden": true, "nodes": [
       { "name": "Event Horizon Core", "path": "", "effect": "Once per mission, a gravity well pins enemy ships in place: they can't escape, and every ally gets +2 dice to hit them this round. Risk: the strain does 2 Hull damage. Uses an Ethereal upgrade slot.", "status": "locked", "hidden": false },
