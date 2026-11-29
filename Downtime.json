@@ -75,7 +75,7 @@
       "minStake": 1,
       "maxStake": 5,
       "target": 20,
-      "dealerStandsOn": 15,
+      "dealerStandsOn": 16,
       "fluxFrom": 5,
       "payouts": [
         { "result": "win", "min": 0, "max": 0, "multiplier": 1, "reward": "" },
@@ -120,9 +120,9 @@
       "fluxFrom": 5,
       "payouts": [
         { "result": "safe5", "min": 0, "max": 0, "multiplier": 1, "reward": "" },
-        { "result": "safe7", "min": 0, "max": 0, "multiplier": 3, "reward": "" },
-        { "result": "safe8", "min": 0, "max": 0, "multiplier": 5, "reward": "" },
-        { "result": "clear", "min": 0, "max": 0, "multiplier": 10, "reward": "Good" }
+        { "result": "safe7", "min": 0, "max": 0, "multiplier": 2, "reward": "" },
+        { "result": "safe8", "min": 0, "max": 0, "multiplier": 3, "reward": "" },
+        { "result": "clear", "min": 0, "max": 0, "multiplier": 8, "reward": "Good" }
       ]
     }
   ],
