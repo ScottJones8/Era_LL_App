@@ -1,5 +1,5 @@
 {
-  "visible": false,
+  "visible": true,
 
   "tableTimes": [ { "day": "Tuesday", "start": "19:30", "end": "22:00" } ],
   "tableOpen": "",
